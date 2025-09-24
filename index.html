@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C/C++ Installer</title>
+  <style>
+    /* Reset & base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f7fa;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #1e2a38;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2rem;
+    }
+
+    main {
+      flex: 1;
+      padding: 40px 20px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .intro h2 {
+      font-size: 1.8rem;
+      color: #1e2a38;
+      margin-bottom: 10px;
+    }
+
+    .intro p {
+      font-size: 1rem;
+      color: #555;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .feature-box {
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 8px;
+      transition: box-shadow 0.3s;
+    }
+
+    .feature-box:hover {
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .feature-box h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #1e2a38;
+    }
+
+    .feature-box p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .download-section {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .download-btn {
+      background-color: #1e90ff;
+      color: #fff;
+      padding: 12px 28px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .download-btn:hover {
+      background-color: #0078d4;
+    }
+
+    footer {
+      background-color: #1e2a38;
+      color: #ccc;
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      .intro h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>C/C++ Installer</h1>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Fast, Lightweight, and Reliable C/C++ Installer</h2>
+      <p>
+        Developed by Nikhil Kumar, this tool simplifies the setup process for C/C++ development environments. Ideal for students, professionals, and hobbyists.
+      </p>
+    </section>
+
+    <section class="features">
+      <div class="feature-box">
+        <h3>🔧 Auto Setup</h3>
+        <p>Automatically installs compilers, sets environment variables, and configures paths.</p>
+      </div>
+      <div class="feature-box">
+        <h3>⚡ Lightweight</h3>
+        <p>Minimalist design with a small footprint. Doesn’t bloat your system.</p>
+      </div>
+      <div class="feature-box">
+        <h3>🧪 Tested & Trusted</h3>
+        <p>Tested across multiple Windows and Linux versions for maximum compatibility.</p>
+      </div>
+      <div class="feature-box">
+        <h3>🌐 Offline Support</h3>
+        <p>Works even without an internet connection using pre-downloaded packages.</p>
+      </div>
+    </section>
+
+    <section class="download-section">
+      <a href="YOUR_INSTALLER_LINK.exe" class="download-btn" download>⬇️ Download Installer</a>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Your Name. All rights reserved.
+  </footer>
+
+</body>
+</html>
